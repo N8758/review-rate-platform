@@ -1,0 +1,187 @@
+/* =============================================
+   AddReviewModal.css  —  Review & RATE
+   Matches Figma: centered modal, star rating,
+   purple blob top-left, Save button
+   ============================================= */
+
+/* ---------- Trigger button (+ Add Review) ---------- */
+.add-review-btn {
+  background: #9333ea;
+  color: white;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background 0.2s ease;
+  white-space: nowrap;
+}
+
+.add-review-btn:hover {
+  background: #7e22ce;
+}
+
+/* ---------- Dark overlay ---------- */
+.modal-overlay {
+  position: fixed;
+  inset: 0;                          /* top/right/bottom/left: 0 */
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+/* ---------- Modal box ---------- */
+.modal-box {
+  background: white;
+  border-radius: 20px;
+  padding: 36px 32px 32px;
+  width: 100%;
+  max-width: 420px;
+  position: relative;
+  overflow: hidden;                  /* clips the blob */
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+}
+
+/* ---------- Purple blob top-left (matches Figma) ---------- */
+.modal-blob {
+  position: absolute;
+  top: -40px;
+  left: -40px;
+  width: 130px;
+  height: 130px;
+  background: #9333ea;
+  border-radius: 50%;
+  opacity: 0.85;
+  pointer-events: none;
+}
+
+/* ---------- Close button ---------- */
+.modal-close {
+  position: absolute;
+  top: 14px;
+  right: 16px;
+  background: none;
+  border: none;
+  font-size: 18px;
+  color: #6b7280;
+  cursor: pointer;
+  line-height: 1;
+  z-index: 1;
+}
+
+.modal-close:hover {
+  color: #111827;
+}
+
+/* ---------- Title ---------- */
+.modal-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #111827;
+  margin: 0 0 20px 0;
+  text-align: center;
+  position: relative;               /* above blob */
+  z-index: 1;
+}
+
+/* ---------- Labels ---------- */
+.modal-label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 6px;
+  margin-top: 14px;
+}
+
+.modal-label:first-of-type {
+  margin-top: 0;
+}
+
+/* ---------- Inputs ---------- */
+.modal-input,
+.modal-textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1.5px solid #e5e7eb;
+  border-radius: 8px;
+  font-size: 14px;
+  color: #111827;
+  outline: none;
+  box-sizing: border-box;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  background: white;
+}
+
+.modal-input:focus,
+.modal-textarea:focus {
+  border-color: #9333ea;
+  box-shadow: 0 0 0 3px rgba(147, 51, 234, 0.12);
+}
+
+.modal-textarea {
+  height: 90px;
+  resize: none;
+}
+
+/* ---------- Star rating row ---------- */
+.star-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 6px;
+  margin-top: 4px;
+}
+
+.modal-star {
+  width: 32px;
+  height: 32px;
+  cursor: pointer;
+  transition: transform 0.15s ease, color 0.15s ease;
+}
+
+.modal-star.filled {
+  color: #f59e0b;               /* amber */
+}
+
+.modal-star.empty {
+  color: #d1d5db;               /* gray */
+}
+
+.modal-star:hover {
+  transform: scale(1.2);
+}
+
+.star-label {
+  font-size: 13px;
+  color: #6b7280;
+  margin-left: 6px;
+  font-weight: 500;
+}
+
+/* ---------- Save button ---------- */
+.modal-submit-btn {
+  width: 100%;
+  background: #9333ea;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 700;
+  margin-top: 24px;
+  transition: background 0.2s ease, transform 0.15s ease;
+}
+
+.modal-submit-btn:hover {
+  background: #7e22ce;
+  transform: translateY(-1px);
+}
+
+.modal-submit-btn:active {
+  transform: scale(0.98);
+}

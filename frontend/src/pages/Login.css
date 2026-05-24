@@ -1,0 +1,196 @@
+.login-page{
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+min-height:100vh;
+
+background:#ffffff;
+
+padding:20px;
+
+}
+
+.login-card{
+
+width:430px;
+
+background:white;
+
+padding:40px;
+
+border-radius:25px;
+
+box-shadow:
+0px 10px 30px
+rgba(0,0,0,.08);
+
+text-align:center;
+
+transition:.3s;
+
+border:1px solid #f1f1f1;
+
+}
+
+.login-card:hover{
+
+transform:translateY(-5px);
+
+}
+
+.login-card h1{
+
+font-size:35px;
+
+margin-bottom:8px;
+
+color:#1f2937;
+
+font-weight:700;
+
+}
+
+.login-card p{
+
+font-size:15px;
+
+color:#6b7280;
+
+margin-bottom:30px;
+
+}
+
+.login-card form{
+
+display:flex;
+
+flex-direction:column;
+
+gap:18px;
+
+}
+
+.login-card input{
+
+padding:14px;
+border:1px solid #e5e7eb;
+border-radius:12px;
+font-size:15px;
+outline:none;
+background:#fafafa;
+transition:.3s;
+
+color:#111827;          /* add this */
+caret-color:#111827;    /* add this */
+
+}
+
+.login-card input:focus{
+
+border-color:#9333ea;
+
+background:white;
+
+box-shadow:
+0px 0px 10px
+rgba(147,51,234,.2);
+
+}
+
+.login-card button{
+
+padding:14px;
+
+border:none;
+
+border-radius:12px;
+
+background:#9333ea;
+
+color:white;
+
+font-size:16px;
+
+font-weight:600;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+.login-card button:hover{
+
+background:#7e22ce;
+
+transform:translateY(-2px);
+
+}
+
+.signup-link{
+
+margin-top:25px;
+
+font-size:15px;
+
+color:#6b7280;
+
+}
+
+.signup-link a{
+
+margin-left:5px;
+
+text-decoration:none;
+
+font-weight:700;
+
+color:#9333ea;
+
+}
+
+.signup-link a:hover{
+
+text-decoration:underline;
+
+}
+
+@media(max-width:768px){
+
+.login-card{
+
+width:100%;
+
+padding:25px;
+
+}
+
+.login-card h1{
+
+font-size:28px;
+
+}
+
+}
+
+
+/* Fix autofill issue */
+
+.login-card input:-webkit-autofill,
+.login-card input:-webkit-autofill:hover,
+.login-card input:-webkit-autofill:focus,
+.login-card input:-webkit-autofill:active{
+
+-webkit-box-shadow:0 0 0 30px #fafafa inset !important;
+
+-webkit-text-fill-color:#111827 !important;
+
+caret-color:#111827;
+
+transition:background-color 5000s ease-in-out 0s;
+
+}

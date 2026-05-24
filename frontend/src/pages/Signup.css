@@ -1,0 +1,199 @@
+.signup-page{
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+min-height:100vh;
+
+padding:20px;
+
+background:white;
+
+}
+
+.signup-card{
+
+width:430px;
+
+background:white;
+
+padding:40px;
+
+border-radius:25px;
+
+border:1px solid #f1f1f1;
+
+box-shadow:
+0px 10px 30px
+rgba(0,0,0,.08);
+
+text-align:center;
+
+transition:.3s;
+
+}
+
+.signup-card:hover{
+
+transform:translateY(-5px);
+
+}
+
+.signup-card h1{
+
+font-size:35px;
+
+font-weight:700;
+
+color:#1f2937;
+
+margin-bottom:8px;
+
+}
+
+.signup-card p{
+
+font-size:15px;
+
+color:#6b7280;
+
+margin-bottom:30px;
+
+}
+
+.signup-card form{
+
+display:flex;
+
+flex-direction:column;
+
+gap:18px;
+
+}
+
+.signup-card input{
+
+padding:14px;
+
+border:1px solid #e5e7eb;
+
+border-radius:12px;
+
+outline:none;
+
+font-size:15px;
+
+background:#fafafa;
+
+transition:.3s;
+
+}
+
+.signup-card input:focus{
+
+background:white;
+
+border-color:#9333ea;
+
+box-shadow:
+0px 0px 10px
+rgba(147,51,234,.2);
+
+}
+
+.signup-card button{
+
+padding:14px;
+
+border:none;
+
+border-radius:12px;
+
+background:#9333ea;
+
+color:white;
+
+font-size:16px;
+
+font-weight:600;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+.signup-card button:hover{
+
+background:#7e22ce;
+
+transform:translateY(-2px);
+
+}
+
+.login-link{
+
+margin-top:25px;
+
+font-size:15px;
+
+color:#6b7280;
+
+}
+
+.login-link a{
+
+margin-left:5px;
+
+text-decoration:none;
+
+font-weight:700;
+
+color:#9333ea;
+
+}
+
+.login-link a:hover{
+
+text-decoration:underline;
+
+}
+
+@media(max-width:768px){
+
+.signup-card{
+
+width:100%;
+
+padding:25px;
+
+}
+
+.signup-card h1{
+
+font-size:28px;
+
+}
+
+}
+
+
+/* Fix browser autofill */
+
+.signup-card input:-webkit-autofill,
+.signup-card input:-webkit-autofill:hover,
+.signup-card input:-webkit-autofill:focus,
+.signup-card input:-webkit-autofill:active{
+
+-webkit-box-shadow:0 0 0 30px #fafafa inset !important;
+
+-webkit-text-fill-color:#111827 !important;
+
+caret-color:#111827;
+
+transition:background-color 5000s ease-in-out 0s;
+
+}

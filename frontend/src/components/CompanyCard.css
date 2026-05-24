@@ -1,0 +1,158 @@
+/* =============================================
+   CompanyCard.css  —  Review & RATE
+   ============================================= */
+
+.card {
+  display: flex;
+  flex-direction: row;        /* FORCE horizontal - fixes vertical stacking */
+  align-items: center;
+  gap: 20px;
+  background: #ffffff;
+  padding: 20px 24px;
+  border-radius: 14px;
+  margin-bottom: 16px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.07);
+  width: 100%;
+  box-sizing: border-box;
+  text-align: left !important;  /* override Home.css text-align:center */
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  position: relative;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.10);
+}
+
+.card-logo {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 10px;
+  flex-shrink: 0;
+  margin-bottom: 0 !important;  /* override Home.css margin-bottom:15px */
+}
+
+.card-info {
+  flex: 1;
+  min-width: 0;
+  text-align: left !important;  /* override Home.css centering */
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.card-name {
+  font-size: 20px;
+  font-weight: 700;
+  color: #111827;
+  margin: 0 0 6px 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-align: left;
+}
+
+.card-address {
+  font-size: 13px;
+  color: #6b7280;
+  margin: 0 0 12px 0;
+  text-align: left;
+}
+
+.card-rating {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+}
+
+.rating-value {
+  font-size: 16px;
+  font-weight: 700;
+  color: #111827;
+  line-height: 1;
+}
+
+.stars {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.star {
+  width: 18px;
+  height: 18px;
+  color: #f59e0b;
+}
+
+.star.empty {
+  color: #d1d5db;
+}
+
+.review-count {
+  font-size: 13px;
+  color: #6b7280;
+  font-weight: 500;
+}
+
+.card-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  flex-shrink: 0;
+  width: 160px;
+  align-self: stretch;
+}
+
+.card-date {
+  font-size: 12px;
+  color: #9ca3af;
+  text-align: right;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+
+.review-btn {
+  background: #1f2937 !important;  /* override Home.css purple button */
+  color: #ffffff !important;
+  border: none;
+  padding: 9px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+  transition: background 0.2s ease;
+  white-space: nowrap;
+  text-decoration: none;
+  display: inline-block;
+  margin-top: 0 !important;  /* override Home.css margin-top:15px */
+}
+
+.review-btn:hover {
+  background: #111827 !important;
+}
+
+@media (max-width: 640px) {
+  .card {
+    flex-direction: column !important;
+    align-items: flex-start;
+    padding: 16px;
+    gap: 14px;
+  }
+
+  .card-right {
+    width: 100%;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    align-self: auto;
+  }
+
+  .card-date {
+    text-align: left;
+  }
+}
